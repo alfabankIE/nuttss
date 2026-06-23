@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сухофрукты и Орехи</title>
+<style>
+body{margin:0;font-family:Arial;background:#faf7ef;color:#333;scroll-behavior:smooth}
+header{position:sticky;top:0;background:#1f4d2e;padding:15px;display:flex;justify-content:space-between}
+header a{color:white;text-decoration:none;margin:0 10px}
+.hero{background:linear-gradient(135deg,#1f4d2e,#b08d2f);color:#fff;text-align:center;padding:100px 20px}
+section{padding:50px 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#fff;padding:20px;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,.1)}
+img{width:100%;height:220px;object-fit:cover;border-radius:15px}
+.btn{background:#b08d2f;color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none}
+footer{background:#1f4d2e;color:#fff;padding:20px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+<div>Сухофрукты и Орехи</div>
+<nav>
+<a href="#catalog">Каталог</a>
+<a href="#gallery">Галерея</a>
+<a href="#contacts">Контакты</a>
+</nav>
+</header>
+
+<div class="hero">
+<h1>Натуральные сухофрукты и орехи</h1>
+<p>Свежая продукция каждый день</p>
+<a class="btn" href="#catalog">Перейти в каталог</a>
+</div>
+
+<section id="catalog">
+<h2>Каталог</h2>
+<div class="grid">
+<div class="card">Сухофрукты</div>
+<div class="card">Орехи</div>
+<div class="card">Финики</div>
+<div class="card">Фисташки</div>
+<div class="card">Манго</div>
+</div>
+</section>
+
+<section id="gallery">
+<h2>Галерея</h2>
+<div class="grid">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Dried_fruits.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/70/Mixed_nuts.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Dates_fruits.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Pistachios_in_shell.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Dried_mango.jpg">
+</div>
+</section>
+
+<section id="contacts">
+<h2>Контакты</h2>
+<p>📍 Ростов-на-Дону, Буденновский проспект, 12А</p>
+<p>📞 <a href="tel:+79085182779">+7 (908) 518-27-79</a></p>
+<p>🕗 08:00–19:00</p>
+<p>ИП Ахмедов Сухроб Муроджонович<br>ИНН: 780253202801<br>ОГРНИП: 322619600237037</p>
+</section>
+
+<footer>© Сухофрукты и Орехи</footer>
+</body>
+</html>
